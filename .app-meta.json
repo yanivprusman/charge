@@ -3,5 +3,8 @@
   "icon": "HandCoins",
   "sharedLibs": [
     "android-feedback-lib"
+  ],
+  "keepRunning": [
+    "dev"
   ]
 }

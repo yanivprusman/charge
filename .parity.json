@@ -1,0 +1,40 @@
+{
+ "pairs": [
+  {
+   "name": "app",
+   "web": [
+    "app",
+    "lib"
+   ],
+   "phone": [
+    "mobile"
+   ]
+  }
+ ],
+ "webOnly": {},
+ "phoneOnly": {},
+ "baseline": {
+  "app": {
+   "web": [
+    "access-code",
+    "cancel-charge",
+    "cancel-dialog",
+    "cancel-dialog-confirm",
+    "cancel-dialog-keep",
+    "cancel-notify-payer",
+    "charge-form",
+    "charge-list",
+    "charge-row",
+    "notice-copy",
+    "notice-extra",
+    "outstanding-total",
+    "refresh-charges",
+    "request-payment",
+    "sign-in",
+    "sign-in-form",
+    "sign-out"
+   ],
+   "phone": []
+  }
+ }
+}
